@@ -1,5 +1,5 @@
 # Intro
-Once a connection is established, client & server can exchange arbitrary data using two different packet type `Coop.Network.Protocol.EPacket`. Which packet to use depends on the amount of data, frequency of updates and intended use case.
+Once a connection is established, client & server can exchange arbitrary data using two different packet type `Network.Protocol.EPacket`. Which packet to use depends on the amount of data, frequency of updates and intended use case.
 
 # `EPacket.Sync`
 Contain an arbitrary payload of `byte[]` which is relayed to `ISaveData::Receive` (TODO: rename class to better represent its use). 
