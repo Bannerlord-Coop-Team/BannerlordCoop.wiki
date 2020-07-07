@@ -4,7 +4,11 @@
 3. Run the `runmefirst.cmd` to dynamically attach your Bannerlord path.
 4. References will have to be updated as well. This can be done in Visual Studio by right-clicking references, going to browse, navigating to your Bannerlord directory, and selecting all TaleWorld.* .dlls. There are additional .dlls in the Modules folder, being the Native and StoryMode.
 5. Try to build the project. If there are any issues contact someone in the discord.
-
+# Acknowledgments
+Contributers should look these libraries
+* Zenrith for [Multiplayer](https://github.com/Zetrith/Multiplayer)
+* Salminar for [NoHarmony](https://github.com/Salminar/NoHarmony)
+* ashoulson for [RailGunNet](https://github.com/ashoulson/RailgunNet)
 # Choose an issue
 Find something you would like to work on from the [issues](https://github.com/Bannerlord-Coop-Team/BannerlordCoop/issues) page. You can also look at the [projects](https://github.com/Bannerlord-Coop-Team/BannerlordCoop/projects) page for more organized issues.
 
