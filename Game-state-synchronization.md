@@ -1,3 +1,6 @@
+# Overview
+![](https://i.imgur.com/ejrypIx.png)
+
 # Intro
 Once a connection is established, client & server can exchange arbitrary data using two different packet type `Network.Protocol.EPacket`. Which packet to use depends on the amount of data, frequency of updates and intended use case.
 
