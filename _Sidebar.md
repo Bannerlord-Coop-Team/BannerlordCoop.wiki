@@ -11,8 +11,9 @@
     <details>
       <summary><a href="https://github.com/Bannerlord-Coop-Team/BannerlordCoop/wiki/Processes">Processes</a></summary>
       <blockquote>
-      <a href=""></a>
-      <a href=""></a>
+      <a href="">Branching</a>
+      <a href="">Issues</a>
+      <a href="">Pull Requests</a>
       <blockquote>
     </details>
     </blockquote>
