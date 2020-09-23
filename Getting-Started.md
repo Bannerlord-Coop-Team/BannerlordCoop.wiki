@@ -7,7 +7,7 @@
 6. Click start external program and browse to your Bannerlord path. You should select the executable for Bannerlord normally located at `bin\Win64_Shipping_Client\Bannerlord.exe`
 7. For the command line arguments enter this `/singleplayer /server _MODULES_*Native*SandBoxCore*CustomBattle*SandBox*StoryMode*Coop*_MODULES_`
 8. Now we need to enter the working directory. NOTE: This will select a folder, not a file. The folder you need to select for this is `bin\Win64_Shipping_Client`. The same path that `Bannerlord.exe` is located.
-9. (Optional)Setup a client instance.
+9. (Optional) Setup a client instance.
    1. To run a client instance open the ClientDebug options. Go to debug and do steps 6-8. The difference here is the command line arguments which should be changed to `/singleplayer /client _MODULES_*Native*SandBoxCore*CustomBattle*SandBox*StoryMode*Coop*_MODULES_`.
   
    2. Now open the Solution 'Coop' properties -> Startup Projects. Select multiple projects and make sure Coop and ClientDebug are set to start.
