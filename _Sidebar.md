@@ -7,7 +7,9 @@
   <details open>
     <summary><a href="">Persistence</a></summary>
     <blockquote>
-    <summary><a href="https://github.com/Bannerlord-Coop-Team/BannerlordCoop/wiki/Party-movement-synchronization">Party Movement</a></summary>
+      [[Party movement synchronization]]
+      [[RPC]]
+    </blockquote>
   </details>
   <details open>
     <summary><a href="">Collaberation</a></summary>
