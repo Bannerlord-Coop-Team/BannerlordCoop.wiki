@@ -7,7 +7,7 @@
   <details open>
     <summary><a href="">Persistence</a></summary>
     <blockquote>
-      [[Party movement synchronization]]
+      [[Party movement synchronization]] <br/>
       [[RPC]]
     </blockquote>
   </details>
