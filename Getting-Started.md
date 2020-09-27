@@ -1,3 +1,6 @@
+## Game Version
+We are currently using Bannerlord version 1.5.1 for development. This will change as we update to develop with newer versions.
+
 ## Project Setup
 1. Clone the repository somewhere on your machine.
 2. Submodules will have to be updated using the command `git submodule update`.
