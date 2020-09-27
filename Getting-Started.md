@@ -11,7 +11,10 @@
    1. To run a client instance open the ClientDebug options. Go to debug and do steps 6-8. The difference here is the command line arguments which should be changed to `/singleplayer /client _MODULES_*Native*SandBoxCore*CustomBattle*SandBox*StoryMode*Coop*_MODULES_`.
   
    2. Now open the Solution 'Coop' properties -> Startup Projects. Select multiple projects and make sure Coop and ClientDebug are set to start.
-10. Try to build the project. If there are any issues contact someone in the discord.
+10. Click debug
+11. Create a new game and save it as "MP"
+12. Click on "host game" at the menu and the game will load the "MP" save file on the host. (and client if that is setup)
+13. If there are any issues contact someone in the discord.
 
 ## Acknowledgments
 Contributers should look these libraries
