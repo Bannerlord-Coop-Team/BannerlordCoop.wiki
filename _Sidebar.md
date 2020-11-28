@@ -12,7 +12,7 @@
     </blockquote>
   </details>
   <details open>
-    <summary><a href="">Collaberation</a></summary>
+    <summary><a href="">Collaboration</a></summary>
     <blockquote>
     <summary><a href="https://github.com/Bannerlord-Coop-Team/BannerlordCoop/wiki/Getting-Started">Getting Started</a></summary>
     <details>
