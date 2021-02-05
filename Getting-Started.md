@@ -2,7 +2,7 @@
 We are currently using Bannerlord version 1.5.5 for development. This will change as we update to develop with newer versions.
 
 ## Project Setup
-1. Clone the repository somewhere on your machine.
+1. Clone the repository using `https` somewhere on your machine.
 2. Submodules will have to be updated using the command `git submodule update --recursive --force`.
 3. Run the `runmefirst.cmd` to dynamically attach your Bannerlord path and resolve references.
 4. If references in projects did not resolved automatically do the following. This can be done in Visual Studio by right-clicking references, going to browse, navigating to your Bannerlord directory through the mb2 shortcut, and selecting all TaleWorld.* .dlls. There are additional .dlls in the Modules folder, being the Native and StoryMode.
