@@ -1,3 +1,5 @@
 Welcome to the BannerlordCoop wiki!
 
-## [Getting Started](https://github.com/Bannerlord-Coop-Team/BannerlordCoop/wiki/Getting-Started)
+Wiki is now depricated. Please see https://bannerlord-coop-team.github.io/BannerlordCoop/index.html
+
+## [Getting Started](https://bannerlord-coop-team.github.io/BannerlordCoop/overview/project_setup.html)
