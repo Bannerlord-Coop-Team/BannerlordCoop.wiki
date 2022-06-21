@@ -1,5 +1,5 @@
 ## Game Version
-We are currently using Bannerlord version 1.5.5 for development. This will change as we update to develop with newer versions.
+We are currently using Bannerlord version 1.7.2 for development. This will change as we update to develop with newer versions.
 
 ## Project Setup
 1. Clone the repository using `https` somewhere on your machine.
