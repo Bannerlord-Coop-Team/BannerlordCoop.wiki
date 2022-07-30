@@ -1,5 +1,5 @@
 Battles network is a pure P2P instance based network.
-![An image should be here](https://cdn.discordapp.com/attachments/909500386262515784/1002665476561829888/unknown.png)
+![An image should be here](https://github.com/Bannerlord-Coop-Team/BannerlordCoop/blob/missions-battles/Images/BattlesNetwork.png)
 NOTE: The CoopServer only manages the creation and deletion of instances, no network traffic is transmitted through the server.
 
 ## [IPacket](https://github.com/Bannerlord-Coop-Team/BannerlordCoop/blob/missions-battles/source/Coop.Tests/Mission/DistributedP2P_Test.cs#L33) and [IPacketHander](https://github.com/Bannerlord-Coop-Team/BannerlordCoop/blob/missions-battles/source/Coop.Tests/Mission/DistributedP2P_Test.cs#L48)
