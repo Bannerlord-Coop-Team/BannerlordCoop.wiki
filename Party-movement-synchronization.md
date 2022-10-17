@@ -1,1 +1,0 @@
-[[doc/Persistence_Movement.drawio.svg]]
