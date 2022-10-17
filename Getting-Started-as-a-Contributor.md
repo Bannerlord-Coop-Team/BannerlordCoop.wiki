@@ -8,4 +8,4 @@
 * [Event Choreography](https://www.youtube.com/watch?v=TA12e2ZJcGg&t=220s)
 * Bannerlord Codebase
 
-If you feel you could contribute continue to the [environment setup guide]().
+If you feel you could contribute continue to the [environment setup guide](https://github.com/Bannerlord-Coop-Team/BannerlordCoop/wiki/Environment-Setup-Guide).
