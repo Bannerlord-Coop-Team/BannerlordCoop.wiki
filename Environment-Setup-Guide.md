@@ -32,3 +32,21 @@ We are currently using Bannerlord version 1.8.x for development. This will chang
 11. Create a new game and save it as "MP"
 12. Click on "host game" at the menu and the game will load the "MP" save file on the host. (and client if that is setup)
 13. If there are any issues contact someone in the discord.
+
+# Choose an issue
+Find something you would like to work on from the [issues](https://github.com/Bannerlord-Coop-Team/BannerlordCoop/issues) page. You can also look at the [projects](https://github.com/Bannerlord-Coop-Team/BannerlordCoop/projects) page for more organized issues.
+
+## Create a branch for your feature
+All enhancement issues should have its own branch. Create one if one does not already exist.
+
+## Creating Pull Requests
+Create a [pull request](https://github.com/Bannerlord-Coop-Team/BannerlordCoop/pulls) using your feature branch.
+
+The source branch should be your branch and the target branch should be **development**.
+
+
+
+***
+
+## We will be using this branching strategy
+![Image not found](https://nvie.com/img/git-model@2x.png)
