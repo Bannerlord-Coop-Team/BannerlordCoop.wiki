@@ -1,0 +1,11 @@
+## What skills do you need?
+* C# Programming Experience
+
+## What tools/knowledge are used?
+* [Harmony](https://harmony.pardeike.net)
+* Serialization
+* Networking
+* [Event Choreography](https://www.youtube.com/watch?v=TA12e2ZJcGg&t=220s)
+* Bannerlord Codebase
+
+If you feel you could contribute continue to the [environment setup guide]().
