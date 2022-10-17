@@ -1,7 +1,7 @@
 ## What skills do you need?
 * C# Programming Experience
 
-## What tools/knowledge are used?
+## What tools/knowledge is used?
 * [Harmony](https://harmony.pardeike.net)
 * Serialization
 * Networking
