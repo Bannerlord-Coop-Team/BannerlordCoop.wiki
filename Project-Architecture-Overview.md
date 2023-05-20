@@ -2,14 +2,11 @@
 In Bannerlord Coop exists 4 projects<br/>
 ![Projects](https://github.com/Bannerlord-Coop-Team/BannerlordCoop/assets/15619189/e5e3ece6-3453-4142-8c8b-ef34e5ab2a34)
 
-# The Service Structure
-Every domain (Client/Server/Common/etc.) will have a set of services. A service a collection of functionality for a given piece of the mod. For example, Kingdoms will have it's own service. In the Kingdom service, some of the main separation of functionality includes Handlers, Messages. 
-**Handlers**
-Handlers manage sending and receiving messages, both over the network and internally (through the message broker).
+
 
 
 # Module Communication
-Our mod uses event driven design, meaning we heavily use the observer pattern to create a reactive system.
+Our mod uses event driven design, meaning we heavily use the [pub-sub pattern]() to create a reactive system.
 To do this we use a **Message Broker** <br/>
 ![MessageBroker](https://github.com/Bannerlord-Coop-Team/BannerlordCoop/assets/15619189/3df4c9cb-3c78-4470-b70d-2cec3022837f)
 
@@ -19,6 +16,11 @@ There are 3 different types of messages
 - Command (Changes the state of the game or mod)
 - Response (Response to a command, i.e. Success, Failure, or some other relevant information)
 - Event (Something has happened without a command)
+
+# The Service Structure
+Every domain (Client/Server/Common/etc.) will have a set of services. A service a collection of functionality for a given piece of the mod. For example, Kingdoms will have it's own service. In the Kingdom service, some of the main separation of functionality includes Handlers, Messages. 
+**Handlers**
+Handlers manage sending and receiving messages, both over the network and internally (through the message broker).
 
 # Coop
 The Coop project is the entry point for the mod. The functionality here will be minimal and likely you will not touch this.<br/>
