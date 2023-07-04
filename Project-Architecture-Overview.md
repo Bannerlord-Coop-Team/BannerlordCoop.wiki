@@ -12,10 +12,17 @@ To do this we use a **Message Broker** <br/>
 
 The message broker can be used to send messages between domains (Client/Server/Common/etc.) and even between services.
 
+
 There are 3 different types of messages
 - Command (Changes the state of the game or mod)
 - Response (Response to a command, i.e. Success, Failure, or some other relevant information)
 - Event (Something has happened without a command)
+
+# Network Communication
+To communicate over the network we use a the same messages as above.
+To send a message over the network, we use the `INetwork` interface.
+
+Using the network object, you can send any message over the network (that is serializable using protobuf). An [example](https://github.com/Bannerlord-Coop-Team/BannerlordCoop/blob/development/source/Coop.Core/Client/Services/MobileParties/Messages/NetworkRequestMobilePartyControl.cs).
 
 # The Service Structure
 Every domain (Client/Server/Common/etc.) will have a set of services. A service a collection of functionality for a given piece of the mod. For example, Kingdoms will have it's own service. In the Kingdom service, some of the main separation of functionality includes Handlers, Messages. 
