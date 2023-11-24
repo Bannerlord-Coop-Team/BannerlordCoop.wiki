@@ -13,7 +13,7 @@ For any questions join the [discord](https://discord.gg/VXqGyT8). Make sure to v
 TODO make setup video
 
 ## Game Version
-We are currently using Bannerlord version 1.8.x for development. This will change as we update to develop with newer versions.
+We are usually on the latest Bannerlord version for development (As of writing version 1.1.6 is the latest)
 
 ## Project Setup
 1. Clone the repository using `https` or using `ssh` somewhere on your machine.
