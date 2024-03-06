@@ -1,6 +1,6 @@
 # Example
 ```CS
-internal class HeroDataHandler : IHandler
+public class HeroDataHandler : IHandler
 {
     public HeroDataHandler(IAutoSync autoSync)
     {
