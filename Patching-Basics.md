@@ -1,7 +1,8 @@
 # Property Patching
 Property setters only need to be patched because when syncing state only data needs to be synchronized and getters do not need to be patched (unless they are changing the data they store).
 
-For patching setters, a tool exists to do this automatically called `IAutoSync`. Read more about it here https://github.com/Bannerlord-Coop-Team/BannerlordCoop/wiki/Property-AutoSync
+For patching setters, a tool exists to do this automatically called `IAutoSync`.<br/>
+Read more about it here https://github.com/Bannerlord-Coop-Team/BannerlordCoop/wiki/Property-AutoSync
 
 # Field Patching
 The only way of syncing fields currently is by using a transpiler and injecting an intercept method.
