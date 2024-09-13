@@ -1,29 +1,28 @@
-The `IAutoSync` interface currently only provides functionality to automatically sync **property setters**.
+The Autosync framework through ~~immense pain~~ magic (aka Reflection.Emit) will sync data automatically between the server and all clients.
 
-`AutoSync` will create a handler, internal messages, a network message, and a patch for the provided property's setter.
+Currently the Autosync framework only provides server controlled functionality.
+- If a auto synced value is changed on the server it will update for all clients
+- If a auto synced value is changed on the client it will not set the value and log an error
 
-For example the following
+### Prerequisites
+- Lifetime sync is setup for your declaring class and the type of the field (if it is a class/struct, native types work by default)
 
-![image](https://github.com/Bannerlord-Coop-Team/BannerlordCoop/assets/15619189/48f5f821-8e8f-46cd-8d73-4c2547755aea)
+### Terms
+- Declaring class - The class that contains the field
+- Sync - State is updated to match the controlling entity (the server in our case)
+
 
 # Example Usage
 ```CS
-// TODO rename
-public class HeroDataHandler : IHandler
+class FiefSync : IAutoSync
 {
-    public HeroDataHandler(IAutoSync autoSync)
+    public FiefSync(IAutoSyncBuilder autoSyncBuilder)
     {
-        // Copy and paste the following line for each property you need to sync
-        autoSync.SyncProperty<Hero>(AccessTools.Property(typeof(Hero), nameof(Hero.Build)), GetHeroId);
-    }
+        // Sync a field
+        autoSyncBuilder.AddField(AccessTools.Field(typeof(Fief), nameof(Fief.GarrisonPartyComponent)));
 
-    public static string GetHeroId(Hero hero)
-    {
-        return hero.StringId;
-    }
-
-    public void Dispose()
-    {
+        // Sync a property
+        autoSyncBuilder.AddProperty(AccessTools.Property(typeof(Fief), nameof(Fief.FoodStocks)));
     }
 }
 ```
