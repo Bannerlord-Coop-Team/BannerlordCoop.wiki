@@ -18,8 +18,11 @@ class FiefSync : IAutoSync
 {
     public FiefSync(IAutoSyncBuilder autoSyncBuilder)
     {
-        // Sync a field
+        // Sync a field in declaring class
         autoSyncBuilder.AddField(AccessTools.Field(typeof(Fief), nameof(Fief.GarrisonPartyComponent)));
+
+        // Sync a field called by an external class/external function call (aka not in this class)
+        autoSyncBuilder.AddFieldChangeMethod(AccessTools.Method(typeof(TBD), nameof(Example.ExampleExternalMethod)));
 
         // Sync a property
         autoSyncBuilder.AddProperty(AccessTools.Property(typeof(Fief), nameof(Fief.FoodStocks)));
