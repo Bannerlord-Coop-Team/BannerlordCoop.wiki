@@ -29,3 +29,11 @@ class FiefSync : IAutoSync
     }
 }
 ```
+
+# Testing
+Testing properties
+https://github.com/Bannerlord-Coop-Team/BannerlordCoop/blob/development/source/E2E.Tests/Services/Fiefs/SyncFiefTests.cs#L92
+
+Testing fields
+WARNING: Setting the field directly in the test will not trigger a field changed event. To do so get the field set intercept from the environment from the example below
+https://github.com/Bannerlord-Coop-Team/BannerlordCoop/blob/development/source/E2E.Tests/Services/Fiefs/SyncFiefTests.cs#L44
