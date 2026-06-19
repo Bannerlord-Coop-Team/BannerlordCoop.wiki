@@ -32,7 +32,7 @@ Notes:
 
 ---
 
-### [GameThread](https://github.com/Bannerlord-Coop-Team/BannerlordCoop/blob/development/source/Common/GameThread.cs#L14C14-L14C25)
+### GameThread
 
 [GameThread](https://github.com/Bannerlord-Coop-Team/BannerlordCoop/blob/development/source/Common/GameThread.cs#L14C14-L14C25) is used to run code on the game thread.
 
