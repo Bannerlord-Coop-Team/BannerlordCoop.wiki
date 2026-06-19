@@ -12,4 +12,4 @@
 If you feel you could contribute continue to the [environment setup guide](https://github.com/Bannerlord-Coop-Team/BannerlordCoop/wiki/Environment-Setup-Guide).
 
 Table of Contents
-[Framework Definitions](https://github.com/Bannerlord-Coop-Team/BannerlordCoop/wiki/Framework-Definitions)
+- [Framework Definitions](https://github.com/Bannerlord-Coop-Team/BannerlordCoop/wiki/Framework-Definitions)
