@@ -3,28 +3,21 @@
 1. Clone the repo to a folder of some kind, for example: ~/Documents/Repos/Bannerlord/
 2. In the same folder (not in BannerlordCoop project folder), create a new folder named `compatdata`, and in compatdata, create 3 subfolders:
 `261550_s`, `261550_c1`, and `261550_c2`
-3. Next to the compatdata and BannerlordCoop project folder, create a new file and name it ```Directory.Build.props```, edit it and paste in the following:
-   ```csharp
-   <Project>
-     <ItemGroup>
-       <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="All" />
-     </ItemGroup>
-   </Project>
    ```
    At this point, your folder structure should look similar to:
    ```
    Bannerlord/
    ├── BannerlordCoop/
    ├── compatdata/
-   │   ├── 261550_s/
-   │   ├── 261550_c1/
-   │   └── 261550_c2/
-   └── Directory.Build.props
+       ├── 261550_s/
+       ├── 261550_c1/
+       └── 261550_c2/
+
    ```
-4. Open the project in rider and go to File → Settings → Build, Execution, Deployment → Toolsets and Build. Verify the 
+3. Open the project in rider and go to File → Settings → Build, Execution, Deployment → Toolsets and Build. Verify the 
 mono executable path and the MSBuild version are filled out. Using the dotnet 10 SDK MSBuild works fine, as does the latest version of mono.
-5. Go to steam, find Bannerlord, right click → Manager → Browse Local Files, and take note of the path. We'll be using this to make a symlink.
-6. Go to the BannerlordCoop project root folder, open a terminal and run:
+4. Go to steam, find Bannerlord, right click → Manager → Browse Local Files, and take note of the path. We'll be using this to make a symlink.
+5. Go to the BannerlordCoop project root folder, open a terminal and run:
    ```
    rm -rf ./mb2 &&
    ln -sfn "/path/to/bannerlord/from/earlier" ./mb2 &&
