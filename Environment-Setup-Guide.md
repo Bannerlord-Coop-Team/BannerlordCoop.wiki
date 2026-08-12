@@ -16,6 +16,9 @@ TODO make setup video
 We are usually on the latest Bannerlord version for development (As of writing version 1.1.6 is the latest)
 
 ## Project Setup
+[Linux setup guide (Rider)](Linux-Environment-Setup.md)
+
+#### Windows Setup
 1. Clone the repository using `https` or using `ssh` somewhere on your machine.
 2. Run the `runmefirst.cmd` to dynamically attach your Bannerlord path and resolve references.
 3. If references in projects did not resolved automatically do the following. This can be done in Visual Studio by right-clicking references, going to browse, navigating to your Bannerlord directory through the mb2 shortcut, and selecting all TaleWorld.* .dlls. There are additional .dlls in the Modules folder, being the Native and StoryMode.
