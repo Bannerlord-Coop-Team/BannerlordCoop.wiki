@@ -3,12 +3,12 @@
 1. Clone the repo to a folder of some kind, for example: ~/Documents/Repos/Bannerlord/
 2. In the same folder (not in BannerlordCoop project folder), create a new folder named `compatdata`, and in compatdata, create 3 subfolders:
 `261550_s`, `261550_c1`, and `261550_c2`
-   ```
+
    At this point, your folder structure should look similar to:
    ```
    Bannerlord/
    ├── BannerlordCoop/
-   ├── compatdata/
+   └── compatdata/
        ├── 261550_s/
        ├── 261550_c1/
        └── 261550_c2/
