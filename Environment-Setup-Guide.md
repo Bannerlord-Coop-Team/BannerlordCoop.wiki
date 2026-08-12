@@ -16,7 +16,7 @@ TODO make setup video
 We are usually on the latest Bannerlord version for development (As of writing version 1.1.6 is the latest)
 
 ## Project Setup
-[Linux setup guide (Rider)](Linux-Environment-Setup.md)
+[Linux setup guide (Rider)](https://github.com/Bannerlord-Coop-Team/BannerlordCoop/wiki/Linux-Environment-Setup)
 
 #### Windows Setup
 1. Clone the repository using `https` or using `ssh` somewhere on your machine.
